@@ -64,11 +64,11 @@ export function Footer({ onNavigate }: FooterProps) {
               <div className="space-y-3 mb-6">
                 <div className="flex items-center gap-3 text-soft-gray">
                   <Mail className="h-4 w-4 text-neon-blue" />
-                  <span>contact@navilon-dev.com</span>
+                  <span>radar.navilon@gmail.com</span>
                 </div>
                 <div className="flex items-center gap-3 text-soft-gray">
                   <Phone className="h-4 w-4 text-neon-blue" />
-                  <span>+1 (555) 123-4567</span>
+                  <span>+1 (415) 555-0123</span>
                 </div>
                 <div className="flex items-center gap-3 text-soft-gray">
                   <MapPin className="h-4 w-4 text-neon-blue" />

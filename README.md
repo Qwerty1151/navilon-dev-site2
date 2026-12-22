@@ -121,7 +121,7 @@ npm run clean        # Очистка кэша и артефактов
 
 **Navilon Dev**
 - 🌐 Website: [navilon-dev.com](https://navilon-dev.com)
-- 📧 Email: contact@navilon-dev.com
+- 📧 Email: radar.navilon@gmail.com
 - 💼 LinkedIn: [Navilon Dev](https://linkedin.com/company/navilon-dev)
 
 ---

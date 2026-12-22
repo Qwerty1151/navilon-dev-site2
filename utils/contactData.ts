@@ -27,8 +27,8 @@ export interface ContactMethod {
 
 export const contactInfo: ContactInfo = {
   address: "123 Innovation Street, Tech District, Global City",
-  phone: "+1 (555) 123-4567",
-  email: "contact@navilon-dev.com",
+  phone: "+1 (415) 555-0123",
+  email: "radar.navilon@gmail.com",
   businessHours: "Monday - Friday: 9:00 AM - 6:00 PM"
 };
 
@@ -98,14 +98,14 @@ export const contactMethods: ContactMethod[] = [
     icon: "mail",
     title: "Email Us",
     description: "Send us an email and we'll get back to you within 24 hours",
-    contact: "contact@navilon-dev.com",
+    contact: "radar.navilon@gmail.com",
     type: "email"
   },
   {
     icon: "phone",
     title: "Call Us",
     description: "Speak with our team directly",
-    contact: "+1 (555) 123-4567",
+    contact: "+1 (415) 555-0123",
     type: "phone"
   },
   {

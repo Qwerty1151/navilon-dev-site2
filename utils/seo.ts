@@ -61,7 +61,7 @@ export function createOrganizationStructuredData(): StructuredData {
       {
         "@type": "ContactPoint",
         "contactType": "customer service",
-        "email": "contact@navilon-dev.com",
+        "email": "radar.navilon@gmail.com",
         "availableLanguage": ["English", "Russian", "German", "French", "Spanish", "Polish", "Chinese"]
       },
       {
@@ -117,8 +117,8 @@ export function createServiceStructuredData(serviceName: string, description: st
     "availableChannel": {
       "@type": "ServiceChannel",
       "serviceUrl": "https://navilon-dev.com/contact",
-      "serviceSmsNumber": "+1-555-123-4567",
-      "servicePhone": "+1-555-123-4567"
+      "serviceSmsNumber": "+1-415-555-0123",
+      "servicePhone": "+1-415-555-0123"
     }
   };
 }
